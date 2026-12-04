@@ -1,0 +1,377 @@
+/* =====================================
+   1. GENERAL STYLING
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0d0d12;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+section {
+    scroll-margin-top: 75px;
+}
+
+h1, h2, h3, h4, h5 {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+p {
+    color: #b8b8c7;
+}
+
+
+/* =====================================
+   2. NAVBAR
+===================================== */
+
+.navbar {
+    background-color: #15151f;
+    padding: 15px 0;
+    border-bottom: 1px solid #29243a;
+}
+
+.navbar-brand {
+    color: #a970ff !important;
+    font-size: 25px;
+}
+
+.nav-link {
+    color: #d0cde0 !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #b47aff !important;
+}
+
+.navbar-toggler {
+    border-color: #a970ff;
+}
+
+
+/* =====================================
+   3. HERO SECTION
+===================================== */
+
+.hero-section {
+    padding: 100px 20px;
+    background: linear-gradient(
+        135deg,
+        #171326,
+        #28164b,
+        #101018
+    );
+    text-align: center;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-section .btn {
+    padding: 12px 30px;
+}
+
+
+/* =====================================
+   4. BUTTONS
+===================================== */
+
+.btn-primary {
+    background-color: #873fff;
+    border-color: #873fff;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #6924d4;
+    border-color: #6924d4;
+    transform: translateY(-2px);
+}
+
+
+/* =====================================
+   5. SECTION HEADINGS
+===================================== */
+
+.section-heading h2 {
+    color: #b47aff;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #a5a5b5;
+}
+
+
+/* =====================================
+   6. CARDS
+===================================== */
+
+.card {
+    background-color: #191923;
+    color: white;
+    border: 1px solid #302842;
+    border-radius: 12px;
+}
+
+.registration-card,
+.task-form-card,
+.task-list-card,
+.about-card {
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* =====================================
+   7. FORM STYLING
+===================================== */
+
+.form-label {
+    color: #d8c8f5;
+    font-weight: 600;
+}
+
+.form-control,
+.form-select {
+    background-color: #252532;
+    color: white;
+    border: 1px solid #44375c;
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #252532;
+    color: white;
+    border-color: #a970ff;
+    box-shadow: 0 0 0 0.2rem rgba(169, 112, 255, 0.2);
+}
+
+.form-control::placeholder {
+    color: #9995a8;
+}
+
+.form-select option {
+    background-color: #252532;
+    color: white;
+}
+
+
+/* =====================================
+   8. STATISTICS CARDS
+===================================== */
+
+.stats-card {
+    border-bottom: 3px solid #994dff;
+    transition: 0.3s;
+}
+
+.stats-card:hover {
+    transform: translateY(-5px);
+    border-color: #c18bff;
+}
+
+.stats-card h3 {
+    color: #b47aff;
+    font-size: 32px;
+}
+
+.stats-card p {
+    margin-bottom: 0;
+}
+
+
+/* =====================================
+   9. TASK LIST
+===================================== */
+
+.task-list-card h4 {
+    color: #b47aff;
+}
+
+.empty-message {
+    padding: 20px 0;
+}
+
+.task-item {
+    background-color: #252532;
+    border: 1px solid #44375c;
+    border-left: 4px solid #994dff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.task-item h5 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.task-item p {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.task-item.completed h5 {
+    text-decoration: line-through;
+    color: #9995a8;
+}
+
+.task-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.task-actions button {
+    font-size: 12px;
+}
+
+
+/* =====================================
+   10. SEARCH FIELD
+===================================== */
+
+#searchTask {
+    border: 1px solid #7545b7;
+}
+
+#searchTask:focus {
+    border-color: #b47aff;
+}
+
+
+/* =====================================
+   11. ABOUT SECTION
+===================================== */
+
+.about-card {
+    border-top: 3px solid #994dff;
+}
+
+.about-card h3 {
+    color: #b47aff;
+    margin-bottom: 15px;
+}
+
+
+/* =====================================
+   12. MODAL
+===================================== */
+
+.modal-content {
+    background-color: #191923;
+    color: white;
+    border: 1px solid #7545b7;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: #393044;
+}
+
+.modal-title {
+    color: #b47aff;
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+
+/* =====================================
+   13. FOOTER
+===================================== */
+
+.footer {
+    background-color: #15151f;
+    border-top: 1px solid #302842;
+    margin-top: 50px;
+}
+
+.footer h5 {
+    color: #b47aff;
+    font-size: 22px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+/* =====================================
+   14. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        padding: 70px 15px;
+    }
+
+    .hero-section h1 {
+        font-size: 32px;
+    }
+
+    .hero-section p {
+        font-size: 15px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .task-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .task-actions {
+        width: 100%;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .hero-section h1 {
+        font-size: 27px;
+    }
+
+    .stats-card h3 {
+        font-size: 25px;
+    }
+
+    .task-item {
+        padding: 12px;
+    }
+
+}
